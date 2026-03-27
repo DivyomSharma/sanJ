@@ -1,0 +1,5 @@
+﻿Analyzing sanJ...                                               
+
+   info - Use 'const' with the constructor to improve performance - lib\features\search\providers\search_provider.dart:25:5 - prefer_const_constructors
+   info - Use 'const' for final variables initialized to a constant value - lib\features\search\ui\search_screen.dart:144:5 - prefer_const_declarations
+
